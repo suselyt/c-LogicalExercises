@@ -1,0 +1,23 @@
+﻿# Visual Studio files
+.vs/
+*.suo
+*.user
+*.bak
+*.resharper
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Rider files
+.idea/
+
+# Other common files to ignore
+*.log
+*.pdb
+*.tmp
+*.zip
