@@ -34,6 +34,9 @@ namespace ConsoleApp1
                 case "4":
                     ValidarCorreo.Ejecutar();
                     break;
+                case "5":
+                    InvertirPalabras.Ejecutar();
+                    break;
                 default:
                     Console.Error.WriteLine("Opcion invalida");
                     break;
